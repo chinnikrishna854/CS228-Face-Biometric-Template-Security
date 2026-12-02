@@ -1,9 +1,11 @@
-numpy==2.1.3
+# Colab environment inventory; do not blindly install together.
+# Install facenet-pytorch separately with --no-deps as documented.
+numpy==2.4.6
 pandas==2.2.3
-scikit-learn==1.6.1
-Pillow==11.3.0
 matplotlib
-seaborn
-scipy
+Pillow
+scikit-learn
 tqdm
+torch
+torchvision
 facenet-pytorch

@@ -1,0 +1,89 @@
+{
+  "seed": 228,
+  "dataset": "Original LFW full images, MTCNN cropped/aligned",
+  "selected_images": 2541,
+  "successful_detections_before_identity_filter": 2541,
+  "detection_failures": 0,
+  "usable_images": 2541,
+  "train_identities": 94,
+  "val_identities": 32,
+  "test_identities": 32,
+  "train_images": 1564,
+  "val_images": 495,
+  "test_images": 482,
+  "face_encoder": "facenet-pytorch InceptionResnetV1 VGGFace2",
+  "protection": "Keyed 512-to-256 orthogonal projection",
+  "inversion_loss": "L1 + 0.35*(1-FaceNet identity cosine)",
+  "inversion_epochs": 30,
+  "raw_verification": {
+    "false_acceptances": 23,
+    "impostor_trials": 450,
+    "false_rejections": 48,
+    "genuine_trials": 450,
+    "FAR": 0.051111111111111114,
+    "FRR": 0.10666666666666667,
+    "threshold_from_validation": 0.3640475273132324,
+    "test_EER_approx": 0.09111111111111114,
+    "test_ROC_AUC": 0.9704641975308642
+  },
+  "protected_verification": {
+    "false_acceptances": 22,
+    "impostor_trials": 450,
+    "false_rejections": 48,
+    "genuine_trials": 450,
+    "FAR": 0.04888888888888889,
+    "FRR": 0.10666666666666667,
+    "threshold_from_validation": 0.36827903985977173,
+    "test_EER_approx": 0.09555555555555556,
+    "test_ROC_AUC": 0.9656493827160494
+  },
+  "rotated_key_verification": {
+    "false_acceptances": 33,
+    "impostor_trials": 450,
+    "false_rejections": 47,
+    "genuine_trials": 450,
+    "FAR": 0.07333333333333333,
+    "FRR": 0.10444444444444445,
+    "threshold_from_validation": 0.3377670645713806,
+    "test_EER_approx": 0.0955555555555555,
+    "test_ROC_AUC": 0.9662370370370369
+  },
+  "raw_inversion": {
+    "test_images": 482,
+    "reconstruction_MSE": 0.0338110625743866,
+    "reconstruction_L1": 0.14520138502120972,
+    "mean_identity_cosine": 0.5747399800978755,
+    "median_identity_cosine": 0.5951229929924011,
+    "identity_match_threshold": 0.3640475273132324,
+    "identity_match_count": 429,
+    "identity_match_rate": 0.8900414937759336
+  },
+  "protected_known_key_inversion": {
+    "test_images": 482,
+    "reconstruction_MSE": 0.034529224038124084,
+    "reconstruction_L1": 0.14708881080150604,
+    "mean_identity_cosine": 0.5818379515805185,
+    "median_identity_cosine": 0.6164106726646423,
+    "identity_match_threshold": 0.3640475273132324,
+    "identity_match_count": 429,
+    "identity_match_rate": 0.8900414937759336
+  },
+  "changed_key_transfer_inversion": {
+    "test_images": 482,
+    "reconstruction_MSE": 0.03600258752703667,
+    "reconstruction_L1": 0.15230447053909302,
+    "mean_identity_cosine": 0.03169293281973892,
+    "median_identity_cosine": 0.02491283044219017,
+    "identity_match_threshold": 0.3640475273132324,
+    "identity_match_count": 1,
+    "identity_match_rate": 0.002074688796680498
+  },
+  "cross_key_linkability_auc": 0.5224609375,
+  "cross_key_linkability_same_pairs": 32,
+  "environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  }
+}

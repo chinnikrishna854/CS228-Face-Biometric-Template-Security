@@ -1,0 +1,65 @@
+{
+  "method": "PolyProtect paper-inspired five-term polynomial mapping",
+  "paper": "Krivokuca Hahn and Marcel, IEEE T-BIOM 2022, DOI 10.1109/TBIOM.2022.3140472",
+  "poly_m": 5,
+  "overlap": 2,
+  "key_seed_A": 19031,
+  "key_seed_B": 17319,
+  "per_identity_parameters": true,
+  "verification_protocol": "Probe transformed with claimed enrollment identity parameters",
+  "key_A_verification": {
+    "false_acceptances": 16,
+    "impostor_trials": 450,
+    "false_rejections": 34,
+    "genuine_trials": 450,
+    "FAR": 0.035555555555555556,
+    "FRR": 0.07555555555555556,
+    "threshold_from_validation": 0.3876911997795105,
+    "test_EER_approx": 0.06333333333333335,
+    "test_ROC_AUC": 0.9734172839506173,
+    "overlap": 2,
+    "template_dimensions": 171
+  },
+  "key_B_verification": {
+    "false_acceptances": 31,
+    "impostor_trials": 450,
+    "false_rejections": 45,
+    "genuine_trials": 450,
+    "FAR": 0.06888888888888889,
+    "FRR": 0.1,
+    "threshold_from_validation": 0.35791677236557007,
+    "test_EER_approx": 0.0922222222222222,
+    "test_ROC_AUC": 0.9695160493827161,
+    "overlap": 2,
+    "template_dimensions": 171
+  },
+  "known_parameter_inversion": {
+    "test_images": 482,
+    "reconstruction_MSE": 0.03581635281443596,
+    "reconstruction_L1": 0.1509866863489151,
+    "mean_identity_cosine": 0.1688643340514084,
+    "median_identity_cosine": 0.14542551338672638,
+    "identity_match_threshold": 0.3640475273132324,
+    "identity_match_count": 120,
+    "identity_match_rate": 0.24896265560165975
+  },
+  "changed_key_transfer_without_retraining": {
+    "test_images": 482,
+    "reconstruction_MSE": 0.03537919744849205,
+    "reconstruction_L1": 0.14941418170928955,
+    "mean_identity_cosine": 0.16188124801067025,
+    "median_identity_cosine": 0.14221595972776413,
+    "identity_match_threshold": 0.3640475273132324,
+    "identity_match_count": 105,
+    "identity_match_rate": 0.21784232365145229
+  },
+  "cross_key_linkability_auc": 0.638671875,
+  "cross_key_linkability_pairs_per_group": 32,
+  "limitations": [
+    "Identity match evaluated with same FaceNet used in identity-preserving training loss.",
+    "Changed-key transfer does not test an attacker retrained on the new key.",
+    "Cross-key cosine linkability is a limited probe, not a security proof.",
+    "This is an educational implementation of the polynomial transform, not the official PolyProtect experimental protocol.",
+    "Experimental seeds are not cryptographic key management."
+  ]
+}
